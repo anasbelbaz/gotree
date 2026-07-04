@@ -1,0 +1,6 @@
+/gotree
+gotree
+*.exe
+*.test
+*.out
+.DS_Store
